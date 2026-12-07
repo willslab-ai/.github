@@ -25,7 +25,7 @@
 [![Seven Botlings turning to follow a cursor](./assets/botlings-follow.gif)](https://willslab.ai/botlings/)
 
 ```html
-<script type="module" src="https://cdn.jsdelivr.net/npm/@botlings/web-component@0.1.0/dist/standalone.js"></script>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@botlings/web-component@0.2.1/dist/standalone.js"></script>
 <botling-face dna="v1:squircle:gloss:es=round,c=2563eb" size="96"></botling-face>
 ```
 
