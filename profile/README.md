@@ -16,7 +16,7 @@
   <img alt="Open source, MIT" src="https://img.shields.io/badge/open_source-MIT-2563eb?style=flat-square&labelColor=0e1420">
 </p>
 
-## Live from the lab.
+## Live from the lab!
 
 ### [Botlings](https://github.com/willslab-ai/botlings) &nbsp;·&nbsp; open source
 
