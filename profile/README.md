@@ -22,7 +22,7 @@
 <td width="50%" valign="top">
 <h3>Botlings</h3>
 <p><strong>Live · v0.1 · MIT</strong></p>
-<a href="https://willslab.ai/botlings/"><img alt="Botlings expressing different moods" src="https://raw.githubusercontent.com/willslab-ai/botlings/main/docs/assets/moods-showcase.svg"></a>
+<a href="https://willslab.ai/botlings/"><img alt="Botlings expressing different moods" src="./assets/botlings-moods.svg"></a>
 <p>Build a little 3D character that follows your pointer, blinks and changes mood. A shareable DNA string carries its look between the studio, your app and the arcade.</p>
 <p>The spherical eye tracking runs in SVG. The core is about 22 kB gzipped, with <code>@botlings/react</code> and <code>@botlings/web-component</code> adapters for interactive apps.</p>
 <p><code>npm install @botlings/core</code></p>
