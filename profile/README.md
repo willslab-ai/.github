@@ -1,94 +1,90 @@
-[![Valuation software, AI tools and 3D avatars by Will Cunningham. Open Botlings Studio.](./assets/willslab-hero.svg)](https://willslab.ai/botlings/)
+[![I built crowd simulations for Hollywood movies. Now I build with a crowd of coding agents. Build your Botling at willslab.ai.](./assets/willslab-hero.svg)](https://willslab.ai/botlings/)
 
 <p align="center">
-  <a href="https://willslab.ai">WillsLab.ai</a> ·
-  <a href="https://appraiserlab.ai">AppraiserLab ↗</a> ·
-  <a href="https://willslab.ai/botlings/">Botlings Studio ↗</a> ·
-  <a href="https://willslab.ai/marketslab/">MarketsLab ↗</a> ·
+  <a href="https://willslab.ai"><strong>willslab.ai</strong></a> ·
+  <a href="https://willslab.ai/botlings/">Botling Studio ↗</a> ·
   <a href="https://willslab.ai/#games">Play the Arcade ↗</a> ·
-  <a href="https://linkedin.com/in/cunninghamwill">LinkedIn ↗</a>
+  <a href="https://willslab.ai/marketslab/">MarketsLab ↗</a> ·
+  <a href="https://appraiserlab.ai">AppraiserLab ↗</a> ·
+  <a href="https://www.linkedin.com/in/cunninghamwill">LinkedIn ↗</a>
 </p>
 <p align="center">
-  <img alt="Open source, MIT" src="https://img.shields.io/badge/open_source-MIT-2563eb?style=flat-square&amp;labelColor=0e1420">
-  <img alt="Botlings core, 22.18 kB gzipped" src="https://img.shields.io/badge/%40botlings%2Fcore-22.18_kB_gzip-2563eb?style=flat-square&amp;labelColor=0e1420">
-  <img alt="Zero WebGL" src="https://img.shields.io/badge/WebGL-zero-2563eb?style=flat-square&amp;labelColor=0e1420">
-  <img alt="MarketsLab, 268 kB HTML" src="https://img.shields.io/badge/MarketsLab-268_kB_HTML-2563eb?style=flat-square&amp;labelColor=0e1420">
-  <img alt="Botlings Arcade, three live games" src="https://img.shields.io/badge/Botlings_Arcade-3_live_games-2563eb?style=flat-square&amp;labelColor=0e1420">
+  <a href="https://www.npmjs.com/package/@botlings/core"><img alt="@botlings/core downloads per week" src="https://img.shields.io/npm/dw/@botlings/core?style=flat-square&color=2563eb&labelColor=0e1420&label=%40botlings%2Fcore"></a>
+  <a href="https://github.com/willslab-ai/botlings"><img alt="Botlings stars" src="https://img.shields.io/github/stars/willslab-ai/botlings?style=flat-square&color=2563eb&labelColor=0e1420&label=botlings"></a>
+  <a href="https://github.com/willslab-ai/marketslab"><img alt="MarketsLab stars" src="https://img.shields.io/github/stars/willslab-ai/marketslab?style=flat-square&color=2563eb&labelColor=0e1420&label=marketslab"></a>
+  <a href="https://willslab.ai/#games"><img alt="Botlings Arcade, three live games" src="https://img.shields.io/badge/arcade-3_live_games-2563eb?style=flat-square&labelColor=0e1420"></a>
+  <img alt="Open source, MIT" src="https://img.shields.io/badge/open_source-MIT-2563eb?style=flat-square&labelColor=0e1420">
 </p>
 
-## Flagship commercial build
+## Live from the lab.
 
-[![AppraiserLab Studio Context connects appraiser judgment and coding agents to valuation workflows.](./assets/appraiserlab-preview.svg)](https://appraiserlab.ai)
+### [Botlings](https://github.com/willslab-ai/botlings) &nbsp;·&nbsp; open source
 
-**AppraiserLab** is valuation software for working real estate appraisers. Studio Context lets an appraiser and coding agents work from the same assignment evidence. The appraiser weighs that evidence and owns the valuation decision. I’m building AppraiserLab in public while keeping the commercial core private.
+**Bring your AI agent to life!** Design a 3D bot avatar in Botling Studio, then drop it into any app as SVG, React, or a Web Component. Botlings follow your cursor, blink and change mood, all in about 22 kB.
 
-[Visit appraiserlab.ai ↗](https://appraiserlab.ai)
-
-## Open-source releases
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://willslab.ai/botlings/"><img width="100%" alt="Five Botlings showing idle, happy, thinking, working and alert moods" src="./assets/botlings-moods.svg"></a>
-<h3>Botlings</h3>
-<p><strong>Live · v0.1 · MIT</strong></p>
-<p>Give your app a 3D SVG character that follows the pointer, blinks and changes mood. Mix 12 shapes and 40 accessories, then take your look into the arcade with a shareable DNA string.</p>
-<p>The published core is 22.18 kB gzipped. Install it directly or use the React and Web Component adapters.</p>
-<p><code>npm install @botlings/core</code></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://willslab.ai/marketslab/"><img width="100%" alt="Illustrative market regression with a scatter plot and confidence band" src="./assets/marketslab-preview.svg"></a>
-<h3>MarketsLab</h3>
-<p><strong>Live · MIT</strong></p>
-<p>Turn a CSV of property sales into a market trend. Fit a regression, check the coefficients with an independent Householder solver, and rank comparable sales with your own weights.</p>
-<p>The offline workbench fits in one 268 kB HTML file. Your sales data stays on your device. Connect when you want USGS topo or aerial maps.</p>
-</td>
-</tr>
-<tr>
-<td><a href="https://willslab.ai/botlings/"><strong>Live studio ↗</strong></a> · <a href="https://github.com/willslab-ai/botlings">Repository</a> · <a href="https://www.npmjs.com/package/@botlings/core">npm</a></td>
-<td><a href="https://willslab.ai/marketslab/"><strong>Live app ↗</strong></a> · <a href="https://github.com/willslab-ai/marketslab/releases/download/v1.0.0/marketslab.html">Download offline HTML ↓</a> · <a href="https://github.com/willslab-ai/marketslab">Repository</a></td>
-</tr>
-</table>
-
-## Play the Botlings Arcade
-
-<table>
-<tr>
-<td width="33%" valign="top">
-<a href="https://willslab.ai/games/inside-job/"><img width="100%" src="./assets/arcade-inside-job.svg" alt="Two Botlings sneaking through a laser vault"></a>
-<h3><a href="https://willslab.ai/games/inside-job/">Botlings: Inside Job ↗</a></h3>
-<p>Trade replay links to pull off a two-player heist. In Room 3, decide whether to betray your partner.</p>
-</td>
-<td width="33%" valign="top">
-<a href="https://willslab.ai/games/botling-survivor/"><img width="100%" src="./assets/arcade-survivor.svg" alt="A Botling surrounded by rivals in a radar arena"></a>
-<h3><a href="https://willslab.ai/games/botling-survivor/">Botling Survivor ↗</a></h3>
-<p>Steer your Botling through a 2½-minute arena with one thumb. Race the Daily Rival on the same seed.</p>
-</td>
-<td width="33%" valign="top">
-<a href="https://willslab.ai/games/botling-drop/"><img width="100%" src="./assets/arcade-drop.svg" alt="Stacked Botlings under a falling crowned Botling"></a>
-<h3><a href="https://willslab.ai/games/botling-drop/">Botling Drop ↗</a></h3>
-<p>Drop matching Botlings to merge them through ten tiers. Pick your speed and play for the Crown.</p>
-</td>
-</tr>
-</table>
-
-## Give your page a Botling
-
-Paste these two lines into an HTML page, then move your pointer.
+[![Seven Botlings turning to follow a cursor](./assets/botlings-follow.gif)](https://willslab.ai/botlings/)
 
 ```html
 <script type="module" src="https://cdn.jsdelivr.net/npm/@botlings/web-component@0.1.0/dist/standalone.js"></script>
 <botling-face dna="v1:squircle:gloss:es=round,c=2563eb" size="96"></botling-face>
 ```
 
-## Open-source pipeline
+[**Build a Botling ↗**](https://willslab.ai/botlings/) &nbsp;·&nbsp; [Repository](https://github.com/willslab-ai/botlings) &nbsp;·&nbsp; `npm install @botlings/core`
 
-| Project | Where it stands |
+### Play as your Botling!
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://willslab.ai/games/botling-survivor/"><img width="100%" src="./assets/play-botling-survivor.gif" alt="Botling Survivor gameplay"></a>
+<h4><a href="https://willslab.ai/games/botling-survivor/">Botling Survivor ↗</a></h4>
+<p>Glide your Botling around the lab arena, evolve its accessories into wild weapons, and dare your friends to beat your run!</p>
+</td>
+<td width="33%" valign="top">
+<a href="https://willslab.ai/games/botling-drop/"><img width="100%" src="./assets/play-botling-drop.gif" alt="Botling Drop gameplay"></a>
+<h4><a href="https://willslab.ai/games/botling-drop/">Botling Drop ↗</a></h4>
+<p>Stack and merge squishy Botlings inside a live laser chamber, from Chill to Hyper. Keep your stack clear of the Zap Line!</p>
+</td>
+<td width="33%" valign="top">
+<a href="https://willslab.ai/games/inside-job/"><img width="100%" src="./assets/play-inside-job.gif" alt="Botlings: Inside Job gameplay"></a>
+<h4><a href="https://willslab.ai/games/inside-job/">Botlings: Inside Job ↗</a></h4>
+<p>Your Botling holds the security door. Your friend's sneaks through. Send one link, pull off the heist together, or sell each other out!</p>
+</td>
+</tr>
+</table>
+
+### [AppraiserLab](https://appraiserlab.ai) &nbsp;·&nbsp; building in public
+
+[![AppraiserLab: procedural networks and agentic workflows feed an always-live report under the appraiser's control](./assets/appraiserlab-preview.svg)](https://appraiserlab.ai)
+
+Next generation appraisal software built on always-live procedural networks and agentic workflows. Automate routine prep while keeping every calculation visible, editable, and firmly under the appraiser's control. The commercial core stays private. The story is public. [appraiserlab.ai ↗](https://appraiserlab.ai)
+
+### [MarketsLab](https://github.com/willslab-ai/marketslab) &nbsp;·&nbsp; open source
+
+[![MarketsLab: see what the market is really doing](./assets/marketslab-hero.jpg)](https://willslab.ai/marketslab/)
+
+Paste in your MLS export and see what the market is really doing. Fit price trends, double check the math, spot the outliers, rank your comps, and print a market conditions exhibit. It's one HTML file, and your sales data stays in your browser.
+
+[**Open the App ↗**](https://willslab.ai/marketslab/) &nbsp;·&nbsp; [Download ↓](https://github.com/willslab-ai/marketslab/releases/latest/download/marketslab.html) &nbsp;·&nbsp; [Repository](https://github.com/willslab-ai/marketslab)
+
+## Open source, coming next
+
+| | |
 | --- | --- |
-| Hermes Mods | Launching soon. Agent-installable mods for Hermes Desktop add 3D avatars, Lucide icons, user bubble colors and desktop voice controls. |
-| LifeLab | Public repo planned. A self-hosted health and life tracker that keeps personal records on your own server. |
-| Secure Document Signing Utility | In packaging. A standalone, self-hosted PDF signing engine extracted from AppraiserLab. |
+| **Hermes Mods** | Mod packs for Hermes Desktop that your agent can install for you: Botling avatars, Lucide icons, chat bubble themes, and voice upgrades. |
+| **LifeLab** | A private health and life tracker that runs on your own server. Your data stays yours. |
+| **Secure Document Signing** | Sign PDFs and collect signatures on your own server, with no fee per envelope. Being pulled out of AppraiserLab into its own repo. |
 
-## Will Cunningham
+Watch this org to catch each release.
 
-I’m a Bay Area real estate appraiser building AppraiserLab and open-source tools through collaboration with coding agents. At Sony Pictures Imageworks, I worked on procedural networks and led development of crowd-simulation pipelines. I teach practical AI workflows through BAAM and Appraisal Institute workshops.
+## Stop prompting. Start building.
+
+Practical sessions for working professionals ready to move past the chat window. Learn to put agents to work, build your own software, and check what the AI hands back. Your expertise and your accountability stay yours. [Book a talk ↗](https://www.linkedin.com/in/cunninghamwill)
+
+## Different crowd. Same playbook.
+
+I'm **Will Cunningham**. Before I became an appraiser, I worked in **visual effects**, building **crowd simulations and procedural networks**. At Sony Pictures Imageworks, I led development of the crowd simulation pipeline.
+
+That work taught me to think in nodes, automate what repeats, and design for behavior that emerges from simple rules. It's how I build agentic workflows and work with coding agents today: practical engineering that holds up under real production pressure.
+
+<p align="center"><a href="https://willslab.ai"><strong>Follow along at willslab.ai ↗</strong></a></p>
