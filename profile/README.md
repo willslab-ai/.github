@@ -20,12 +20,12 @@
 
 ### [Botlings](https://github.com/willslab-ai/botlings) &nbsp;·&nbsp; open source
 
-**Bring your AI agent to life!** Design a 3D bot avatar in Botling Studio, then drop it into any app as SVG, React, or a Web Component. Botlings follow your cursor, blink and change mood, all in about 22 kB.
+**Bring your AI agent to life!** Design a 3D bot avatar in Botling Studio, then drop it into any app as SVG, React, or a Web Component. Botlings follow your cursor, blink and change mood, all in ~21 kB gzipped.
 
 [![Seven Botlings turning to follow a cursor](./assets/botlings-follow.gif)](https://willslab.ai/botlings/)
 
 ```html
-<script type="module" src="https://cdn.jsdelivr.net/npm/@botlings/web-component@0.2.1/dist/standalone.js"></script>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@botlings/web-component@0.2.2/dist/standalone.js"></script>
 <botling-face dna="v1:squircle:gloss:es=round,c=2563eb" size="96"></botling-face>
 ```
 
