@@ -48,7 +48,7 @@
 <p>Stack and merge squishy Implets inside a live laser chamber, from Chill to Hyper. Keep your stack clear of the Zap Line!</p>
 </td>
 <td width="33%" valign="top">
-<a href="https://willslab.ai/games/inside-job/"><img width="100%" src="./assets/play-inside-job.gif" alt="Implets: Inside Job gameplay"></a>
+<a href="https://willslab.ai/games/inside-job/"><img width="100%" src="./assets/play-inside-job.gif" alt="Implets: Inside Job gameplay: one Implet holds the plate to kill the lasers while the other sneaks past the guard, grabs the loot and escapes"></a>
 <h4><a href="https://willslab.ai/games/inside-job/">Implets: Inside Job ↗</a></h4>
 <p>Your Implet holds the security door. Your friend's sneaks through. Send one link, pull off the heist together, or sell each other out!</p>
 </td>
