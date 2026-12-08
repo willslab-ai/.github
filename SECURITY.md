@@ -1,6 +1,6 @@
 # Security Policy
 
-This policy covers every public repository in the [`willslab-ai`](https://github.com/willslab-ai) organization (Botlings, MarketsLab, the Hermes plugin, and anything published here later) unless a repository has its own `SECURITY.md`.
+This policy covers every public repository in the [`willslab-ai`](https://github.com/willslab-ai) organization (Implets, MarketsLab, the Hermes plugin, and anything published here later) unless a repository has its own `SECURITY.md`.
 
 ## Reporting a vulnerability
 
@@ -21,4 +21,4 @@ WillsLab is a one-person studio, so responses are best effort:
 
 ## Supported versions
 
-Fixes go into the latest release of each project (the newest npm version for `@botlings/*` packages, and `main` for the others). Older versions are not patched.
+Fixes go into the latest release of each project (the newest npm version for `@implets/*` packages, and `main` for the others). Older versions are not patched.
