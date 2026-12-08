@@ -20,16 +20,18 @@
 
 ### [Implets](https://github.com/willslab-ai/implets) &nbsp;·&nbsp; open source
 
-**Bring your AI agent to life!** Design a 3D bot avatar in Implet Studio, then drop it into any app as SVG, React, or a Web Component. Implets follow your cursor, blink and change mood, all in ~22 kB gzipped.
+**Bring your AI agent to life!** Design a 3D bot avatar in Implet Studio, then drop it into any app as SVG, React, or a Web Component. Implets follow your cursor, blink, and express 15 live moods—all in ~22 kB gzipped!
 
-[![Seven Implets turning to follow a cursor](./assets/implets-follow.gif)](https://willslab.ai/implets/)
+[![Implets: they follow your cursor!](./assets/implets-follow.gif)](https://willslab.ai/implets/)
+
+[![Implets: they have all the feels!](./assets/implets-feels.gif)](https://willslab.ai/implets/)
 
 ```html
 <script type="module" src="https://cdn.jsdelivr.net/npm/@implets/web-component@0.4.0/dist/standalone.js"></script>
 <implet-face dna="v1:squircle:gloss:es=round,c=2563eb" size="96"></implet-face>
 ```
 
-[**Build an Implet ↗**](https://willslab.ai/implets/) &nbsp;·&nbsp; [Repository](https://github.com/willslab-ai/implets) &nbsp;·&nbsp; `npm install @implets/core`
+[**Build an Implet! ↗**](https://willslab.ai/implets/) &nbsp;·&nbsp; [Repository](https://github.com/willslab-ai/implets) &nbsp;·&nbsp; `npm install @implets/core`
 
 ### Play as your Implet!
 
