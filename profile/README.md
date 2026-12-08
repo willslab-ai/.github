@@ -1,54 +1,54 @@
-[![I built crowd simulations for Hollywood movies. Now I build with a crowd of coding agents. Build your Botling at willslab.ai.](./assets/willslab-hero.svg)](https://willslab.ai/botlings/)
+[![I built crowd simulations for Hollywood movies. Now I build with a crowd of coding agents. Build your Implet at willslab.ai.](./assets/willslab-hero.svg)](https://willslab.ai/implets/)
 
 <p align="center">
   <a href="https://willslab.ai"><strong>willslab.ai</strong></a> ·
-  <a href="https://willslab.ai/botlings/">Botling Studio ↗</a> ·
+  <a href="https://willslab.ai/implets/">Implet Studio ↗</a> ·
   <a href="https://willslab.ai/#games">Play the Arcade ↗</a> ·
   <a href="https://willslab.ai/marketslab/">MarketsLab ↗</a> ·
   <a href="https://appraiserlab.ai">AppraiserLab ↗</a> ·
   <a href="https://www.linkedin.com/in/cunninghamwill">LinkedIn ↗</a>
 </p>
 <p align="center">
-  <a href="https://www.npmjs.com/package/@botlings/core"><img alt="@botlings/core downloads per week" src="https://img.shields.io/npm/dw/@botlings/core?style=flat-square&color=2563eb&labelColor=0e1420&label=%40botlings%2Fcore"></a>
-  <a href="https://github.com/willslab-ai/botlings"><img alt="Botlings stars" src="https://img.shields.io/github/stars/willslab-ai/botlings?style=flat-square&color=2563eb&labelColor=0e1420&label=botlings"></a>
+  <a href="https://www.npmjs.com/package/@implets/core"><img alt="@implets/core downloads per week" src="https://img.shields.io/npm/dw/@implets/core?style=flat-square&color=2563eb&labelColor=0e1420&label=%40implets%2Fcore"></a>
+  <a href="https://github.com/willslab-ai/implets"><img alt="Implets stars" src="https://img.shields.io/github/stars/willslab-ai/implets?style=flat-square&color=2563eb&labelColor=0e1420&label=implets"></a>
   <a href="https://github.com/willslab-ai/marketslab"><img alt="MarketsLab stars" src="https://img.shields.io/github/stars/willslab-ai/marketslab?style=flat-square&color=2563eb&labelColor=0e1420&label=marketslab"></a>
-  <a href="https://willslab.ai/#games"><img alt="Botlings Arcade, three live games" src="https://img.shields.io/badge/arcade-3_live_games-2563eb?style=flat-square&labelColor=0e1420"></a>
+  <a href="https://willslab.ai/#games"><img alt="Implets Arcade, three live games" src="https://img.shields.io/badge/arcade-3_live_games-2563eb?style=flat-square&labelColor=0e1420"></a>
   <img alt="Open source, MIT" src="https://img.shields.io/badge/open_source-MIT-2563eb?style=flat-square&labelColor=0e1420">
 </p>
 
 ## Live from the lab!
 
-### [Botlings](https://github.com/willslab-ai/botlings) &nbsp;·&nbsp; open source
+### [Implets](https://github.com/willslab-ai/implets) &nbsp;·&nbsp; open source
 
-**Bring your AI agent to life!** Design a 3D bot avatar in Botling Studio, then drop it into any app as SVG, React, or a Web Component. Botlings follow your cursor, blink and change mood, all in ~21 kB gzipped.
+**Bring your AI agent to life!** Design a 3D bot avatar in Implet Studio, then drop it into any app as SVG, React, or a Web Component. Implets follow your cursor, blink and change mood, all in ~21 kB gzipped.
 
-[![Seven Botlings turning to follow a cursor](./assets/botlings-follow.gif)](https://willslab.ai/botlings/)
+[![Seven Implets turning to follow a cursor](./assets/implets-follow.gif)](https://willslab.ai/implets/)
 
 ```html
-<script type="module" src="https://cdn.jsdelivr.net/npm/@botlings/web-component@0.3.0/dist/standalone.js"></script>
-<botling-face dna="v1:squircle:gloss:es=round,c=2563eb" size="96"></botling-face>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@implets/web-component@0.4.0/dist/standalone.js"></script>
+<implet-face dna="v1:squircle:gloss:es=round,c=2563eb" size="96"></implet-face>
 ```
 
-[**Build a Botling ↗**](https://willslab.ai/botlings/) &nbsp;·&nbsp; [Repository](https://github.com/willslab-ai/botlings) &nbsp;·&nbsp; `npm install @botlings/core`
+[**Build an Implet ↗**](https://willslab.ai/implets/) &nbsp;·&nbsp; [Repository](https://github.com/willslab-ai/implets) &nbsp;·&nbsp; `npm install @implets/core`
 
-### Play as your Botling!
+### Play as your Implet!
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://willslab.ai/games/botling-survivor/"><img width="100%" src="./assets/play-botling-survivor.gif" alt="Botling Survivor gameplay"></a>
-<h4><a href="https://willslab.ai/games/botling-survivor/">Botling Survivor ↗</a></h4>
-<p>Glide your Botling around the lab arena, evolve its accessories into wild weapons, and dare your friends to beat your run!</p>
+<a href="https://willslab.ai/games/implet-survivor/"><img width="100%" src="./assets/play-implet-survivor.gif" alt="Implet Survivor gameplay"></a>
+<h4><a href="https://willslab.ai/games/implet-survivor/">Implet Survivor ↗</a></h4>
+<p>Glide your Implet around the lab arena, evolve its accessories into wild weapons, and dare your friends to beat your run!</p>
 </td>
 <td width="33%" valign="top">
-<a href="https://willslab.ai/games/botling-drop/"><img width="100%" src="./assets/play-botling-drop.gif" alt="Botling Drop gameplay"></a>
-<h4><a href="https://willslab.ai/games/botling-drop/">Botling Drop ↗</a></h4>
-<p>Stack and merge squishy Botlings inside a live laser chamber, from Chill to Hyper. Keep your stack clear of the Zap Line!</p>
+<a href="https://willslab.ai/games/implet-drop/"><img width="100%" src="./assets/play-implet-drop.gif" alt="Implet Drop gameplay"></a>
+<h4><a href="https://willslab.ai/games/implet-drop/">Implet Drop ↗</a></h4>
+<p>Stack and merge squishy Implets inside a live laser chamber, from Chill to Hyper. Keep your stack clear of the Zap Line!</p>
 </td>
 <td width="33%" valign="top">
-<a href="https://willslab.ai/games/inside-job/"><img width="100%" src="./assets/play-inside-job.gif" alt="Botlings: Inside Job gameplay"></a>
-<h4><a href="https://willslab.ai/games/inside-job/">Botlings: Inside Job ↗</a></h4>
-<p>Your Botling holds the security door. Your friend's sneaks through. Send one link, pull off the heist together, or sell each other out!</p>
+<a href="https://willslab.ai/games/inside-job/"><img width="100%" src="./assets/play-inside-job.gif" alt="Implets: Inside Job gameplay"></a>
+<h4><a href="https://willslab.ai/games/inside-job/">Implets: Inside Job ↗</a></h4>
+<p>Your Implet holds the security door. Your friend's sneaks through. Send one link, pull off the heist together, or sell each other out!</p>
 </td>
 </tr>
 </table>
@@ -71,7 +71,7 @@ Paste in your MLS export and see what the market is really doing. Fit price tren
 
 | | |
 | --- | --- |
-| **Hermes Mods** | Mod packs for Hermes Desktop that your agent can install for you: Botling avatars, Lucide icons, chat bubble themes, and voice upgrades. |
+| **Hermes Mods** | Mod packs for Hermes Desktop that your agent can install for you: Implet avatars, Lucide icons, chat bubble themes, and voice upgrades. |
 | **LifeLab** | A private health and life tracker that runs on your own server. Your data stays yours. |
 | **Secure Document Signing** | Sign PDFs and collect signatures on your own server, with no fee per envelope. Being pulled out of AppraiserLab into its own repo. |
 
