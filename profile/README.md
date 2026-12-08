@@ -20,7 +20,7 @@
 
 ### [Implets](https://github.com/willslab-ai/implets) &nbsp;·&nbsp; open source
 
-**Bring your AI agent to life!** Design a 3D bot avatar in Implet Studio, then drop it into any app as SVG, React, or a Web Component. Implets follow your cursor, blink and change mood, all in ~21 kB gzipped.
+**Bring your AI agent to life!** Design a 3D bot avatar in Implet Studio, then drop it into any app as SVG, React, or a Web Component. Implets follow your cursor, blink and change mood, all in ~22 kB gzipped.
 
 [![Seven Implets turning to follow a cursor](./assets/implets-follow.gif)](https://willslab.ai/implets/)
 
@@ -55,9 +55,9 @@
 
 ### [AppraiserLab](https://appraiserlab.ai) &nbsp;·&nbsp; building in public
 
-[![AppraiserLab: procedural networks and agentic workflows feed an always-live report under the appraiser's control](./assets/appraiserlab-preview.svg)](https://appraiserlab.ai)
+[![AppraiserLab: live procedural networks and agentic workflows feed a live report under the appraiser's control](./assets/appraiserlab-preview.svg)](https://appraiserlab.ai)
 
-Next generation appraisal software built on always-live procedural networks and agentic workflows. Automate routine prep while keeping every calculation visible, editable, and firmly under the appraiser's control. The commercial core stays private. The story is public. [appraiserlab.ai ↗](https://appraiserlab.ai)
+Next-generation appraisal software built on live procedural networks and agentic workflows. Automate routine prep while keeping every calculation visible, editable, and firmly under the appraiser's control. The commercial core stays private. The story is public. [appraiserlab.ai ↗](https://appraiserlab.ai)
 
 ### [MarketsLab](https://github.com/willslab-ai/marketslab) &nbsp;·&nbsp; open source
 
@@ -71,7 +71,7 @@ Paste in your MLS export and see what the market is really doing. Fit price tren
 
 | | |
 | --- | --- |
-| **Hermes Mods** | Mod packs for Hermes Desktop that your agent can install for you: Implet avatars, Lucide icons, chat bubble themes, and voice upgrades. |
+| **Hermes Mods** | Mod packs for Hermes Desktop that your agent can install for you: [Implet avatars](https://github.com/willslab-ai/hermes-plugin-implets), Lucide icons, chat bubble themes, and voice upgrades. |
 | **LifeLab** | A private health and life tracker that runs on your own server. Your data stays yours. |
 | **Secure Document Signing** | Sign PDFs and collect signatures on your own server, with no fee per envelope. Being pulled out of AppraiserLab into its own repo. |
 
@@ -79,12 +79,12 @@ Watch this org to catch each release.
 
 ## Stop prompting. Start building.
 
-Practical sessions for working professionals ready to move past the chat window. Learn to put agents to work, build your own software, and check what the AI hands back. Your expertise and your accountability stay yours. [Book a talk ↗](https://www.linkedin.com/in/cunninghamwill)
+Signature talk: **AI Beyond Chatbots — Build Your Own Tools**. Hands-on sessions for professionals ready to move past the chat window and build practical tools that leverage their domain expertise. [Book a talk ↗](https://www.linkedin.com/in/cunninghamwill)
 
 ## Different crowd. Same playbook.
 
-I'm **Will Cunningham**. Before I became an appraiser, I worked in **visual effects**, building **crowd simulations and procedural networks**. At Sony Pictures Imageworks, I led development of the crowd simulation pipeline.
+I'm **Will Cunningham** — Certified Residential Appraiser, AI educator, agentic builder, and founder of AppraiserLab. Before I became an appraiser, I worked in **visual effects**, building **crowd simulations and procedural networks**. At Sony Pictures Imageworks, I led development of the crowd simulation pipeline.
 
-That work taught me to think in nodes, automate what repeats, and design for behavior that emerges from simple rules. It's how I build agentic workflows and work with coding agents today: practical engineering that holds up under real production pressure.
+That work taught me to think in live procedural networks and engineer data pipelines built to hold up under real production pressure. It's the same mindset I bring to AppraiserLab and my agentic workflows today.
 
 <p align="center"><a href="https://willslab.ai"><strong>Follow along at willslab.ai ↗</strong></a></p>
